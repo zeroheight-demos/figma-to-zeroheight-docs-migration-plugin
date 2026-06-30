@@ -1,0 +1,21 @@
+{
+  "name": "figma-to-zeroheight-docs",
+  "description": "Migrate Figma component documentation into zeroheight. Reads a Figma page through the Figma Dev Mode MCP, transforms its structured properties, tokens, annotations and authored doc frames into a DSDS 0.12.0 model, and emits copy-pastable zeroheight tabs plus a migration report flagging what was derived vs what must be authored. Never invents content.",
+  "version": "0.12.0",
+  "author": {
+    "name": "zeroheight",
+    "email": "luke@zeroheight.com"
+  },
+  "homepage": "https://designsystemdocspec.org",
+  "repository": "https://github.com/zeroheight-demos/figma-to-zeroheight-docs",
+  "license": "UNLICENSED",
+  "keywords": [
+    "figma",
+    "zeroheight",
+    "dsds",
+    "design-system",
+    "documentation",
+    "migration",
+    "agent-ready"
+  ]
+}
